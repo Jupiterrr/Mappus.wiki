@@ -9,7 +9,8 @@ In der Anfrage wird zudem eine ID übergeben, die Clientseitig gebraucht wird un
 Die Umsetzung des Webservices erfolgt mittels Ruby und Sinatra. 
 
 ### Anfrage
-TODO Format festlegen
+Die Anfrage wird mit GET gesendet.
+`http://mappus.heroku.com/geocode?` TODO Format festlegen
 
 ### Antwort
 Die Ausgabe erfolgt mittel JSon. 
