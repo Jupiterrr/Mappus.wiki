@@ -8,10 +8,10 @@ Es ist notwendig, dass der Server auftretende Fehler nach Möglichkeit toleriert
 In der Anfrage wird zudem eine ID übergeben, die Clientseitig gebraucht wird und die Ergebnisse effizient zuordnen zu können. In der Ausgabe werden die Koordinaten mit der ID zurückgegeben.
 Die Umsetzung des Webservices erfolgt mittels Ruby und Sinatra. 
 
-## Anfrage
+### Anfrage
 TODO Format festlegen
 
-## Antwort
+### Antwort
 Die Ausgabe erfolgt mittel JSon. 
 Die Ergebnisse von Google für einen Anfrageort werden in einem Array gemapt. Das gilt für kein Ergebnis, ein Ergebnis und mehrere Ergebnissen von Google.
 ```
