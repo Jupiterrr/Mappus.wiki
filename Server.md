@@ -10,7 +10,8 @@ Die Umsetzung des Webservices erfolgt mittels Ruby und Sinatra.
 
 ### Anfrage
 Die Anfrage wird mit GET gesendet.
-`http://mappus.heroku.com/geocode?` TODO Format festlegen
+
+`http://mappus.heroku.com/geocode?` **TODO Format festlegen**
 
 ### Antwort
 Die Ausgabe erfolgt mittel JSon. 
